@@ -6,6 +6,8 @@ Dec 2026 · Dmitry Vasilyev
 
 By Dmitry Vasilyev · Case 1, Part 2 of the “Rain in the Mountains” series
 
+**Portfolio note.** This article belongs to the author’s portfolio as an AI evaluation and AI assessment specialist (Case 1, Part 2). It is an independent, free study: the rubric was fixed before scoring, four AI judges and four human raters scored the same eleven answers, and every finding carries an evidence tag (fact, statistics, hypothesis, idea for research). It shows the skills of an AI-evaluation specialist: rubric design, running and auditing AI judges, agreement statistics, and honest reporting of what was and was not confirmed.
+
 ![Cover](https://raw.githubusercontent.com/dvasilyevaiaiai/rain-in-the-mountains-ai-assessment/main/figures/cover.png)
 
 > **This is the continuation of Part 1.** [Part 1, “Rain in the Mountains” or How to Test AI Philosophical Reasoning: Rubric Design](https://walnut-smoke-b82.notion.site/Rain-in-the-Mountains-or-How-to-Test-AI-Philosophical-Reasoning-Rubric-Design-4361936d9fad81deaae2e945fbcc4d9d), built the measuring instrument: a 100-point rubric, frozen before anyone scored anything. Part 1 withheld every result. Part 2 opens the sealed data: who scored what, whether the judges agreed, whether the humans agreed, who caught an invented quotation, and what all of this says about assessing AI. Part 1 was about **designing** a rubric; Part 2 is about **using** it: AI assessment.
