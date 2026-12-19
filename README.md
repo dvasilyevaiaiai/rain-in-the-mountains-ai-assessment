@@ -11,6 +11,9 @@ Part 2 opens the data sealed in Part 1: who scored what, whether the judges agre
 ## Read
 
 - Full article with 14 figures (PDF): [Rain-in-the-Mountains-2-AI-Assessment.pdf](Rain-in-the-Mountains-2-AI-Assessment.pdf)
+- Full article with figures (Notion): https://walnut-smoke-b82.notion.site/Rain-in-the-Mountains-2-AI-Assessment-43b1936d9fad80608856c26794572013
+- LinkedIn article: https://www.linkedin.com/pulse/rain-mountains-part-2-ai-assessment-dmitry-vasilyev-dpoce/
+- Article text (Markdown, figures linked from /figures): [Rain-in-the-Mountains-2-AI-Assessment.md](Rain-in-the-Mountains-2-AI-Assessment.md)
 - Part 1, rubric design: https://github.com/dvasilyevaiaiai/rain-in-the-mountains-rubric-design
 
 ## Scope
